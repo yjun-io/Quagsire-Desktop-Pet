@@ -20,7 +20,8 @@
 <img width="400"  alt="burning" src="https://github.com/user-attachments/assets/5d997180-0063-4c0f-a711-b9573f830deb" /> <br>
 * **🔥 PC 상태 연동 (화상 상태이상)**: <br>CPU나 메모리 사용량이 과부하되면 누오가 붉게 변해 PC 상태를 직관적으로 알려줍니다. <br><br>
 
-<img width="400"  alt="20261231_135157" src="https://github.com/user-attachments/assets/1ef95c65-2cb9-4968-93ae-469189faa75f" /> <br>
+<img width="400"  alt="20261231_135157" src="https://github.com/user-attachments/assets/1ef95c65-2cb9-4968-93ae-469189faa75f" /> <img width="502" height="406" alt="dive" src="https://github.com/user-attachments/assets/9f3ac3fc-e76a-4b79-a528-2b75c4bce5c4" /><br>
+
 * **🎮 포켓몬 기술 상호작용**: <br>`잠자기`, `다이빙(클릭 통과)`, <br>`비바라기(키보드/마우스 연동 폭우)`, `흑안개(창 일괄 정리)` 등<br>누오만의 기술을 사용할 수 있습니다. <br><br>
 
 <img width="400" height="235" alt="shiny" src="https://github.com/user-attachments/assets/47cfc076-7310-47ea-aaeb-91c4f7f4b558" /> <br>
