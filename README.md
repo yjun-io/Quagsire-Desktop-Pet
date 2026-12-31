@@ -1,7 +1,8 @@
 # 🫧 누운누오 (Lying Quagsire)
 
 바탕화면을 짧은 두 팔로 헤엄치며 돌아댕기는 포켓몬 **누오** 데스크톱 펫입니다.<br>
- 느긋하게 헤엄치는 모습을 감상하고, 심심하면 잡아던지세요! *(Windows 10 / 11 지원)*
+ 느긋하게 헤엄치는 모습을 감상하고, 심심하면 잡아던지세요! *(Windows 10 / 11 지원)*<br>
+[![Download Latest](https://shields.io)](https://github.com)
 
 ---
 
