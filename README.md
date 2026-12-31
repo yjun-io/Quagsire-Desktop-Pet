@@ -13,6 +13,7 @@
 <img width="894" height="256" alt="mmoovvee" src="https://github.com/user-attachments/assets/6b266f52-6fe8-4b4b-96bc-6dd8a11ff98b" /><br>
 * **🌊 유유자적 바탕화면 유영**<br> 주사율 125FPS로 gif보다 실제 움직임이 훨씬 더 부드럽습니다! <br><br>
   
+<img width="732" height="450" alt="movement" src="https://github.com/user-attachments/assets/88cfbc28-fc12-48d0-834e-25790043688e" />
 <img width="732" height="180" alt="performance" src="https://github.com/user-attachments/assets/571b1840-2ab1-43ec-882e-5b6c7702c20b" /> <br>
 * **🍃 가벼운 CPU 및 메모리 점유율**: <br>최적화를 최적화해서 무거운 게임이나 작업을 방해하지 않습니다.<br><br>
 
