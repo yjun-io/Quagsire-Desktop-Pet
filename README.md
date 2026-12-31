@@ -10,7 +10,7 @@
 
 ## ✨ 주요 특징
 
-*<img width="400" height="512" alt="moving" src="https://github.com/user-attachments/assets/dadd4f3c-418f-4f83-8212-b475727a4b1f" /> <br>
+*<img width="400" alt="moving" src="https://github.com/user-attachments/assets/dadd4f3c-418f-4f83-8212-b475727a4b1f" /> <br>
 * **🌊 유유자적 바탕화면 유영**: 작업하는 동안 화면 위를 느긋하게 헤엄치며 힐링을 선사합니다. <br>
 * <img width="400"  alt="20261231_135157" src="https://github.com/user-attachments/assets/1ef95c65-2cb9-4968-93ae-469189faa75f" /> <br>
 * **🎮 포켓몬 기술 상호작용**: `잠자기`, `다이빙(클릭 통과)`, `비바라기(키보드/마우스 연동 폭우)`, `흑안개(창 일괄 정리)` 등 누오만의 기술을 사용할 수 있습니다. <br>
