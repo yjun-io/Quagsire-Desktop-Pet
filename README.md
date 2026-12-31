@@ -5,9 +5,9 @@
 느긋하게 헤엄치는 모습을 감상하고, 심심하면 잡아던지세요! *(Windows 10 / 11 지원)*<br>
 
 > 👉 **[🫧 누운누오(Lying Quagsire) v1.0.0 다운로드 바로가기 (Windows)](https://github.com/yjun-io/Quagsire-Desktop-Pet/releases/tag/1.0.0)**
-
+<br>
 ---
-
+<br>
 ## ✨ 주요 특징
 
 <img width="894" height="256" alt="mmoovvee" src="https://github.com/user-attachments/assets/6b266f52-6fe8-4b4b-96bc-6dd8a11ff98b" /><br>
