@@ -3,10 +3,7 @@
 바탕화면을 짧은 두 팔로 헤엄치며 돌아댕기는 포켓몬 **누오** 데스크톱 펫입니다.<br>
 느긋하게 헤엄치는 모습을 감상하고, 심심하면 잡아던지세요! *(Windows 10 / 11 지원)*<br>
 
-<a href="https://github.com">
-  <img src="https://shields.io" alt="Download Latest">
-</a>
-
+👉 **[누운누오 v1.0.0 다운로드 바로가기](내_다운로드_주소)**
 
 ---
 
