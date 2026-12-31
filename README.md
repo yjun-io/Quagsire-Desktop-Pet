@@ -1,9 +1,21 @@
 # 🫧 누운누오 (Lying Quagsire)
 
 바탕화면을 짧은 두 팔로 헤엄치며 돌아댕기는 포켓몬 **누오** 데스크톱 펫입니다.<br>
+<img width="398" height="292" alt="move" src="https://github.com/user-attachments/assets/fc1c48fb-6cb0-4f1b-94b4-4ef4ecb6ef17" />
+
+<img width="602" height="682" alt="throw" src="https://github.com/user-attachments/assets/1c5c5819-527a-4b0a-a1cb-642da8614139" />
 느긋하게 헤엄치는 모습을 감상하고, 심심하면 잡아던지세요! *(Windows 10 / 11 지원)*<br>
 
-> 👉 **[🫧 누운누오 v1.0.0 다운로드 바로가기 (Windows)](https://github.com/yjun-io/Quagsire-Desktop-Pet/releases/tag/1.0.0)**
+> 👉 **[🫧 누운누오(Lying Quagsire) v1.0.0 다운로드 바로가기 (Windows)](https://github.com/yjun-io/Quagsire-Desktop-Pet/releases/tag/1.0.0)**
+
+---
+
+## ✨ 주요 특징
+
+* **🌊 유유자적 바탕화면 유영**: 작업하는 동안 화면 위를 느긋하게 헤엄치며 힐링을 선사합니다.
+* **🎮 포켓몬 기술 상호작용**: `잠자기`, `다이빙(클릭 통과)`, `비바라기(키보드/마우스 연동 폭우)`, `흑안개(창 일괄 정리)` 등 누오만의 기술을 사용할 수 있습니다.
+* **🔥 PC 상태 연동 (화상 상태이상)**: CPU나 메모리 사용량이 과부하되면 누오가 붉게 변해 PC 상태를 직관적으로 알려줍니다.
+* **✨ 5% 확률 이로치 조우**: 실행할 때마다 낮은 확률로 색이 다른(분홍빛) 누오가 등장합니다.
 
 ---
 
