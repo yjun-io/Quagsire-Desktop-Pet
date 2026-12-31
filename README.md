@@ -11,23 +11,19 @@
 ## ✨ 주요 특징
 
 <img width="400" alt="moving" src="https://github.com/user-attachments/assets/dadd4f3c-418f-4f83-8212-b475727a4b1f" /> <br>
-* **🌊 유유자적 바탕화면 유영**<br> gif와 달리 125FPS로 움직임이 부드럽습니다! <br>
+* **🌊 유유자적 바탕화면 유영**<br> gif와 달리 125FPS로 움직임이 부드럽습니다! <br><br>
   
+<img width="732" height="180" alt="performance" src="https://github.com/user-attachments/assets/571b1840-2ab1-43ec-882e-5b6c7702c20b" /> <br>
+* **🍃 가벼운 CPU 및 메모리 점유율**: <br>최적화를 최적화해서 무거운 게임이나 작업을 방해하지 않습니다.<br><br>
 
+<img width="400"  alt="burning" src="https://github.com/user-attachments/assets/5d997180-0063-4c0f-a711-b9573f830deb" /> <br>
+* **🔥 PC 상태 연동 (화상 상태이상)**: <br>CPU나 메모리 사용량이 과부하되면 누오가 붉게 변해 PC 상태를 직관적으로 알려줍니다. <br><br>
 
 <img width="400"  alt="20261231_135157" src="https://github.com/user-attachments/assets/1ef95c65-2cb9-4968-93ae-469189faa75f" /> <br>
 * **🎮 포켓몬 기술 상호작용**: <br>`잠자기`, `다이빙(클릭 통과)`, <br>`비바라기(키보드/마우스 연동 폭우)`, `흑안개(창 일괄 정리)` 등<br>누오만의 기술을 사용할 수 있습니다. <br><br>
 
-  
-<img width="400"  alt="burning" src="https://github.com/user-attachments/assets/5d997180-0063-4c0f-a711-b9573f830deb" /> <br>
-* **🔥 PC 상태 연동 (화상 상태이상)**: <br>CPU나 메모리 사용량이 과부하되면 누오가 붉게 변해 PC 상태를 직관적으로 알려줍니다. <br><br>
-
-  
 <img width="400" height="235" alt="shiny" src="https://github.com/user-attachments/assets/47cfc076-7310-47ea-aaeb-91c4f7f4b558" /> <br>
-* **✨ 5% 확률 이로치 조우**: <br>실행할 때마다 낮은 확률로 색이 다른(분홍빛) 누오가 등장합니다. <br><br>
-
-<img width="732" height="180" alt="performance" src="https://github.com/user-attachments/assets/571b1840-2ab1-43ec-882e-5b6c7702c20b" /> <br>
-* **🍃 가벼운 CPU 및 메모리 점유율**: <br>최적화를 최적화해서 무거운 게임이나 작업을 방해하지 않습니다.<br>
+* **✨ 5% 확률 이로치 조우**: <br>실행할 때마다 낮은 확률로 색이 다른(분홍빛) 누오가 등장합니다. <br>
 
 ---
 
