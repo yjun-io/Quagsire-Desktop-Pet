@@ -15,7 +15,7 @@
   
 <img width="732" height="450" alt="movement" src="https://github.com/user-attachments/assets/88cfbc28-fc12-48d0-834e-25790043688e" />
 <img width="732" height="180" alt="performance" src="https://github.com/user-attachments/assets/571b1840-2ab1-43ec-882e-5b6c7702c20b" /> <br>
-* **🍃 가벼운 CPU 및 메모리 점유율**: <br>최적화를 최적화해서 무거운 게임이나 작업을 방해하지 않습니다.<br><br>
+* **🍃 가벼운 CPU 및 메모리 점유율**: <br>시간이 지날수록 자체 최적화로 무거운 게임이나 작업을 방해하지 않습니다.<br>(초기실행시 렘70mb이하, 이후 20mb아래로 유지)<br><br>
 
 <img width="400"  alt="burning" src="https://github.com/user-attachments/assets/5d997180-0063-4c0f-a711-b9573f830deb" /> <br>
 * **🔥 PC 상태 연동 (화상 상태이상)**: <br>CPU나 메모리 사용량이 과부하되면 누오가 붉게 변해 PC 상태를 직관적으로 알려줍니다. <br><br>
