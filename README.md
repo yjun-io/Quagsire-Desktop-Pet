@@ -4,7 +4,7 @@
 <img width="398" alt="move" src="https://github.com/user-attachments/assets/fc1c48fb-6cb0-4f1b-94b4-4ef4ecb6ef17" /> <img width="258" alt="throw" src="https://github.com/user-attachments/assets/1c5c5819-527a-4b0a-a1cb-642da8614139" /> <br>
 느긋하게 헤엄치는 모습을 감상하고, 심심하면 잡아던지세요! *(Windows 10 / 11 지원)*<br>
 
-> 👉 **[🫧 누운누오(Lying Quagsire) v1.0.0 다운로드 바로가기 (Windows)](https://github.com/yjun-io/Quagsire-Desktop-Pet/releases/tag/1.0.0)**
+> 👉 **[🫧 누운누오(Lying Quagsire) v1.0.0 다운로드 바로가기 (Windows)]((https://github.com/yjun-io/Quagsire-Desktop-Pet/releases/tag/1.1.0))**
 <br>
 ---
 
@@ -37,9 +37,6 @@
 > ⚠️ **주의사항**
 > * **`누운누오.exe` 파일만 단독으로 바탕화면 등 다른 곳으로 빼내면(`_internal` 폴더와 분리되면) 실행되지 않습니다!**  
 >   바탕화면에서 실행하고 싶다면 `.exe` 파일을 우클릭한 뒤, `바로 가기 만들기`를 이용해 주세요.
-> * `C:\Program Files` 등 관리자 권한이 필요한 폴더에 두면 크기·위치·비바라기 횟수가 저장되지 않을 수 있습니다.
-
-* ✨ **이로치 조우:** 실행 시 아주 낮은 확률(**5%**)로 **색이 다른(이로치) 누오**가 등장합니다!
 
 ---
 
