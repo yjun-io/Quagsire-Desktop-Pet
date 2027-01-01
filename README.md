@@ -4,9 +4,10 @@
 <img width="398" alt="move" src="https://github.com/user-attachments/assets/fc1c48fb-6cb0-4f1b-94b4-4ef4ecb6ef17" /> <img width="258" alt="throw" src="https://github.com/user-attachments/assets/1c5c5819-527a-4b0a-a1cb-642da8614139" /> <br>
 느긋하게 헤엄치는 모습을 감상하고, 심심하면 잡아던지세요! *(Windows 10 / 11 지원)*<br>
 
-> 👉 **[🫧 누운누오(Lying Quagsire) v1.1.0 다운로드 바로가기 (Windows)](https://github.com/yjun-io/Quagsire-Desktop-Pet/releases/tag/1.1.0)**
+> 👉 **[🫧 누운누오(Lying Quagsire) v2.0 다운로드 바로가기 (Windows)](https://github.com/yjun-io/Quagsire-Desktop-Pet/releases/tag/2.0)**
 <br>
----
+
+----
 
 ## ✨ 주요 특징
 
@@ -29,14 +30,14 @@
 
 <img width="1326" height="300" alt="shoooong" src="https://github.com/user-attachments/assets/0add9c13-0af5-43c8-b311-790eb59af2d6" />
 * **v2.0기준 토오가 추가되었습니다!**<br>
-<img width="400"  alt="back" src="https://github.com/user-attachments/assets/b85032d7-e51e-44f0-8fcf-3b331b6d0b11" />
+<img width="300"  alt="back" src="https://github.com/user-attachments/assets/b85032d7-e51e-44f0-8fcf-3b331b6d0b11" />
 <img width="436"  alt="diving" src="https://github.com/user-attachments/assets/997ec1b8-d252-426b-bb03-9e42673a38e7" />
 <img width="598"  alt="bongbong" src="https://github.com/user-attachments/assets/8819c428-a0a8-4694-a822-99eccad34372" />
 <img width="550"  alt="eating" src="https://github.com/user-attachments/assets/5eeabe16-1c52-4ade-a375-1f7b5722979a" />
 
 
---- <br>
-
+---- <br>
+ 
 ## 1. 설치 및 실행 방법 (필독!)
 
 1. 배포된 압축 파일(`.zip`)을 **한 폴더에 모두 압축 해제**합니다.
@@ -46,7 +47,7 @@
 > * **`누운누오.exe` 파일만 단독으로 바탕화면 등 다른 곳으로 빼내면(`_internal` 폴더와 분리되면) 실행되지 않습니다!**  
 >   바탕화면에서 실행하고 싶다면 `.exe` 파일을 우클릭한 뒤, `바로 가기 만들기`를 이용해 주세요.
 
----
+----
 
 ## 2. 기본 조작법
 
@@ -56,7 +57,7 @@
 | **좌클릭 드래그 & 놓기** | 누오를 잡아서 화면 밖으로 튕기며 던지기 |
 | **우클릭** | 트레이너 메뉴 열기 |
 
----
+----
 
 ## 3. 우클릭 메뉴 & 포켓몬 기술 안내
 
@@ -86,7 +87,7 @@
 ### 🔴 몬스터볼로 돌아와! (종료)
 * 현재 위치, 크기, 비바라기 횟수를 저장하고 프로그램을 종료합니다.
 
----
+----
 
 ## 4. 특수 상태이상
 
@@ -94,7 +95,7 @@
   PC의 CPU 또는 메모리(RAM) 사용량이 매우 높게 지속되면 누오가 화상에 걸려 붉게 변하며 파닥거립니다.  
   PC 작업량이 안정되면 자연스럽게 회복됩니다.
 
----
+----
 
 ## 5. 보안 경고(Windows Defender) 및 원본 확인 안내
 
@@ -103,6 +104,6 @@
 * 공식 배포처 외의 경로에서 받은 변조 파일에 주의하시고, 필요 시 배포 게시글에 안내된 **원본 SHA-256 해시값**과 대조해 주세요.
 
 
----
+----
 
 > *본 프로그램은 비영리 팬메이드 데스크톱 펫입니다.*
