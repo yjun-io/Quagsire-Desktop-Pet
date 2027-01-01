@@ -29,7 +29,7 @@
 
 <img width="1326" height="300" alt="shoooong" src="https://github.com/user-attachments/assets/0add9c13-0af5-43c8-b311-790eb59af2d6" />
 * **v2.0기준 토오가 추가되었습니다!**<br>
-<img width="300"  alt="back" src="https://github.com/user-attachments/assets/b85032d7-e51e-44f0-8fcf-3b331b6d0b11" />
+<img width="400"  alt="back" src="https://github.com/user-attachments/assets/b85032d7-e51e-44f0-8fcf-3b331b6d0b11" />
 <img width="436"  alt="diving" src="https://github.com/user-attachments/assets/997ec1b8-d252-426b-bb03-9e42673a38e7" />
 <img width="598"  alt="bongbong" src="https://github.com/user-attachments/assets/8819c428-a0a8-4694-a822-99eccad34372" />
 <img width="550"  alt="eating" src="https://github.com/user-attachments/assets/5eeabe16-1c52-4ade-a375-1f7b5722979a" />
