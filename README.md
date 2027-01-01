@@ -27,9 +27,9 @@
 <img width="400" height="235" alt="shiny" src="https://github.com/user-attachments/assets/47cfc076-7310-47ea-aaeb-91c4f7f4b558" /> <br>
 * **✨ 5% 확률 이로치 조우**: <br>실행할 때마다 낮은 확률로 색이 다른(분홍빛) 누오가 등장합니다. <br> <br>
 
+<img width="1326" height="300" alt="shoooong" src="https://github.com/user-attachments/assets/0add9c13-0af5-43c8-b311-790eb59af2d6" />
 * **v2.0기준 토오가 추가되었습니다!**
 <img width="400" height="256" alt="back" src="https://github.com/user-attachments/assets/b85032d7-e51e-44f0-8fcf-3b331b6d0b11" />
-<img width="894" height="256" alt="mmoovvee" src="https://github.com/user-attachments/assets/c7d692a4-9d3f-4056-b925-135ab75743dd" />
 <img width="536" height="336" alt="diving" src="https://github.com/user-attachments/assets/997ec1b8-d252-426b-bb03-9e42673a38e7" />
 <img width="698" height="248" alt="bongbong" src="https://github.com/user-attachments/assets/8819c428-a0a8-4694-a822-99eccad34372" />
 <img width="650" height="294" alt="eating" src="https://github.com/user-attachments/assets/5eeabe16-1c52-4ade-a375-1f7b5722979a" />
