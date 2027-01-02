@@ -1,4 +1,4 @@
-# 누운누오 (Lying Quagsire) v2.0 다운로드 (Windows)](https://github.com/yjun-io/Quagsire-Desktop-Pet/releases/tag/2.0)<br>
+# [누운누오 (Lying Quagsire) v2.0](https://github.com/yjun-io/Quagsire-Desktop-Pet/releases/tag/2.0)<br>
 <img width="894" height="256" alt="mmoovvee" src="https://github.com/user-attachments/assets/308f1717-0428-40d8-bdb8-605091f99782" /><br>
 바탕화면을 짧은 두 팔로 헤엄치며 돌아댕기는 포켓몬 **누오** 데스크톱 펫입니다.<br><br><br><br>
 <img width="398" alt="move" src="https://github.com/user-attachments/assets/fc1c48fb-6cb0-4f1b-94b4-4ef4ecb6ef17" /> <img width="258" alt="throw" src="https://github.com/user-attachments/assets/1c5c5819-527a-4b0a-a1cb-642da8614139" /> <br>
